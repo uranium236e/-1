@@ -1,0 +1,13 @@
+[workspace]
+# Each crate must be built from its own directory so the local
+# .cargo/config.toml (which sets the bare-metal target) is respected.
+# Do NOT run `cargo build` from the workspace root — use build.sh instead.
+members = ["bootloader", "kernel"]
+resolver = "2"
+
+[profile.release]
+opt-level = "s"
+panic = "abort"
+
+[profile.dev]
+panic = "abort"

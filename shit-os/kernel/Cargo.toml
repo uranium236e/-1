@@ -1,0 +1,15 @@
+[package]
+name = "kernel"
+version = "0.1.0"
+edition = "2021"
+
+[[bin]]
+name = "kernel"
+path = "src/main.rs"
+
+[dependencies]
+spin = "0.9"
+uart_16550 = "0.3"
+x86_64 = "0.15"
+pic8259 = "0.10"
+pc-keyboard = "0.7"

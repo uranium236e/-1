@@ -1,0 +1,21 @@
+warning: profiles for the non root package will be ignored, specify profiles at the workspace root:
+package:   /home/exoru/$/ers738/shit-os/kernel/Cargo.toml
+workspace: /home/exoru/$/ers738/shit-os/Cargo.toml
+   Compiling bootloader v0.1.0 (/home/exoru/$/ers738/shit-os/bootloader)
+error: no global memory allocator found but one is required; link to std or add `#[global_allocator]` to a static item that implements the GlobalAlloc trait
+
+error: `#[panic_handler]` function required, but not found
+
+error[E0282]: type annotations needed
+  --> bootloader/src/main.rs:25:9
+   |
+25 |     let kernel_size;
+   |         ^^^^^^^^^^^
+   |
+help: consider giving `kernel_size` an explicit type
+   |
+25 |     let kernel_size: /* Type */;
+   |                    ++++++++++++
+
+For more information about this error, try `rustc --explain E0282`.
+error: could not compile `bootloader` (bin "bootloader") due to 3 previous errors
